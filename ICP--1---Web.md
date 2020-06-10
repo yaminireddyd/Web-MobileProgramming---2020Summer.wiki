@@ -5,6 +5,8 @@ NAME : Yamini Reddy Dontireddy , STUDENT ID : 16293335 , Class ID:12
 
 Task1 : WEB STORM INSTALLING 
 
+https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-1(Web%20Lesson1)/Documentation/WebStrom_Installation.png
+
 
 TASK 2 CREATION OF REMOTE REPOSITORY  CLONE TO LOCAL MACHINE  CREATION OF DIRECTORIES  
 
