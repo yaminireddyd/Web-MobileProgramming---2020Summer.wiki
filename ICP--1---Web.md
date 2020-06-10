@@ -1,4 +1,4 @@
-Welcome to the Web ICP wiki! 
+Welcome to the Web ICP1 wiki! 
 
 WEB PROGRAMMING ICP-1 
 NAME : Yamini Reddy Dontireddy , STUDENT ID : 16293335 , Class ID:12
