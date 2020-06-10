@@ -37,7 +37,7 @@ TASK 5: README.MD FILE
 
 TASK 6: WiKi Page
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-1(Web%20Lesson1)/Documentation/WiKiPage.png)
 
 
 TASK 7: FORK ANY REPOSITORY  
