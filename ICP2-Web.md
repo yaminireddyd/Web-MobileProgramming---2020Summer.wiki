@@ -7,8 +7,8 @@
 **Languages Used:**
 HTML, CSS
 
-**Tool Used:**
-WebStorm, GitHub
+**Tools Used:**
+WebStorm & GitHub
 
 **Objective:**
 To complete 3 given tasks
@@ -29,7 +29,7 @@ The page should contain
 
 **index.html Code snippet:**
 
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP2_Task1/Source/index.html)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP2_Task1/Documentation/Task1_Code1.png)
 
 **Output Snippet:**
 
@@ -58,16 +58,16 @@ Add the notifications icon and your image in the corner of the page and the rece
 
 **Task 3**
 
-create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements•Each color grid should be 70 × 70•The cube should be center-aligned
+Create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements•Each color grid should be 70 × 70•The cube should be Center-aligned
 
 
 **Code Snippet:**
 
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP3_Task3/Source/index.html)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP3_Task3/Documentation/Task3_Code.png)
 
 **CSS Snippet:**
 
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP3_Task3/Source/style.css)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP3_Task3/Documentation/Task3_CSS.png)
 
 **Output Snippet:**
 
