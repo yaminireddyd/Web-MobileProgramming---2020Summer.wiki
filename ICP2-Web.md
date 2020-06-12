@@ -52,22 +52,23 @@ Add the notifications icon and your image in the corner of the page and the rece
 
 **Output Snippet:**
 
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP2_Task2/Documentation/output.png)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP2_Task2/Documentation/Task2_o:p.png)
 
 
 
-CSS
+**Task 3**
+
+create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements•Each color grid should be 70 × 70•The cube should be center-aligned
 
 
+**Code Snippet:**
 
-Task 3
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP3_Task3/Source/index.html)
 
-Create a 'cube shaped color grid' as shownin the Image IIusing HTML
+**CSS Snippet:**
 
-, elements and CSSelements. Each color grid should be 70 × 70. The cube should be center aligned.
-UI
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP3_Task3/Source/style.css)
 
+**Output Snippet:**
 
-
-Code of Color Grid
-
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-2(Web%20Lesson2)/ICP3_Task3/Documentation/Task3_O:P.png)
