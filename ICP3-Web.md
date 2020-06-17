@@ -17,7 +17,7 @@ To finish 2 tasks that covers the topics responsive pages and bootstrap.
 Using java script, developed the Rock Paper Scissors game. 
 
 **HTML Code Snippet:**
-!image(https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RPSTask/Documentation/Task1_htmlcode.png)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RPSTask/Documentation/Task1_htmlcode.png)
 
 
 **Java Script code Snippet :**
