@@ -32,8 +32,11 @@ Using java script, developed the Rock Paper Scissors game.
 **Task 2 - RWD:**
 
 1.Have taken the 'input.html' file and followed the TODO instructions. 
+
 2.Used the bootstrap version 4.5 (taken from the Bootstrap site)and placed it in the header section of the HTML code directly . 
+
 3.Changed various images in the file.
+
 4.Developed a responsive page and ensured the content gets changed when ever the screen size varies.
 
 **HTML Code Snippet**
@@ -46,9 +49,13 @@ Using java script, developed the Rock Paper Scissors game.
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RWD%20Task/Documentation/Output1.png)
 
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RWD%20Task/Documentation/Output2.png)
+
 **UI Snippet - Big Screen**
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RWD%20Task/Documentation/Output3.png)
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RWD%20Task/Documentation/Output4.png)
 
 
 
