@@ -16,16 +16,21 @@ To finish 2 tasks that covers the topics responsive pages and bootstrap.
 **Task 1 :** Rock-Paper-Scissors Game 
 
 Using java script, developed the Rock Paper Scissors game. 
+Used the Math.random() function and also have used the conditional statements - if & else .
 
 **HTML Code Snippet:**
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RPSTask/Documentation/Task1_htmlcode.png)
 
 
 **Java Script code Snippet :**
+Math.random() function is used
+
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RPSTask/Documentation/Task1_jscode.png)
 
 **UI Screen Snippet:**
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RPSTask/Documentation/Output1.png)
+
+User can click on any of the image and then the computer randomly generates the choice and then finally displays the output.
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RPSTask/Documentation/Output2.png)
 
@@ -47,11 +52,15 @@ Using java script, developed the Rock Paper Scissors game.
 
 **UI Snippet - Small Screen**
 
+The content got aligned as per the screen size. 
+
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RWD%20Task/Documentation/Output1.png)
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RWD%20Task/Documentation/Output2.png)
 
 **UI Snippet - Big Screen**
+
+The content got aligned as per the big screen size. 
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-3(Web%20Lesson3)/RWD%20Task/Documentation/Output3.png)
 
