@@ -83,8 +83,7 @@ Used the jQuery and passed it in the header section.
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-4(Web%20Lesson4)/GitHubUserFinder/Documentation/html_snippet.png)
 
-
-**JS Code Snippet: **
+**JS Code Snippet:**
 
 Used the XMLHttpRequest , to call the GitHub API.
 
