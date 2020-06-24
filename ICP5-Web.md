@@ -13,7 +13,7 @@ WebStorm, GitHub
 **Moto:**
 The main moto is t complete 2 tasks
 
-**Task 1 : To Do List **
+**Task 1 :To Do List**
 
 Developed a basic To-Do-List application using Angular.
 
@@ -78,7 +78,7 @@ when the user clicks on the stop button , the timer stops as below
 
 Have basically created 2 components separately. 1) Time Component and 2) Countdown Component 
 
-**Time Component - TypeScript Snippet **
+**Time Component - TypeScript Snippet**
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-5(Web%20Lesson5)/Task2-CountDown/Screenprints/Timecomponet_TypescriptFile.png)
 
