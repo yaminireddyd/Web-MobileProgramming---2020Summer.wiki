@@ -28,9 +28,9 @@ Created  different components for each and every page. Below are the UI snippets
 
 **Search Landing Page:** The moment user lands, he will be viewing the below page. 
 
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-6(Web%20Lesson6)/FindYourrecipe/ScreenPrints/Searchoutput.png)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-6(Web%20Lesson6)/FindYourrecipe/ScreenPrints/Searchlanding.png)
 
-For example, i have searched for "cake" in "Birmingham". Below is the output.
+For example, when the user searches for "cake" in "Birmingham". Below is the output .
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-6(Web%20Lesson6)/FindYourrecipe/ScreenPrints/Searchoutput.png)
 
@@ -81,7 +81,11 @@ In Angular, the app starts from index.html-> main.ts- > app module -> app compon
 
 **Type Script Snippets:**
 
-In the below snippets, you will find the APIs used for the application. 
+In the below snippets, you will find the APIs(along with various parameters) used for the application.
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-6(Web%20Lesson6)/FindYourrecipe/ScreenPrints/searchtypescript.png)
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-6(Web%20Lesson6)/FindYourrecipe/ScreenPrints/searchtypescript1.png) 
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-6(Web%20Lesson6)/FindYourrecipe/ScreenPrints/approuting.png)
 
