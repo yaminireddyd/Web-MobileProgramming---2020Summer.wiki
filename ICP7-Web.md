@@ -46,11 +46,13 @@ The user can click on the edit button below to modify the changes .
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-7(Web%20Lesson7)/LibraryManagementSystem_MongoDB/Screenprints/Adding%20Details.png)
 
-Once, the details are updated, the DB also gets updated . Modified the published year from "" to "" .
+After modifying the details of the published year.
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-7(Web%20Lesson7)/LibraryManagementSystem_MongoDB/Screenprints/UIEdit.png)
 
+Once, the details are updated, the DB also gets updated . Modified the published year from "2018" to "2001" .
 
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-7(Web%20Lesson7)/LibraryManagementSystem_MongoDB/Screenprints/DBEdit.png)
 
 **Book Delete Snippet:**
 
@@ -103,10 +105,10 @@ Below is the JavasScript code snippet for the record updation.
 
 **Compilation Steps Snippet:**
 
-"node server.js" - To show the DB connectivity.
+"node app.js" - To show the DB connectivity.
 "npm run start" - To run the project. 
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-7(Web%20Lesson7)/LibraryManagementSystem_MongoDB/Screenprints/compilation1.png)
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-7(Web%20Lesson7)/LibraryManagementSystem_MongoDB/Screenprints/Compilation2.png)
 
