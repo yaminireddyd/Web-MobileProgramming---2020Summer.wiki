@@ -8,7 +8,7 @@
 
 **Anusha Pratipatti - 28**
 
-**Sundeep Meesala - **
+**Sundeep Meesala -23**
 
 ****Objective:****
 
@@ -18,7 +18,7 @@ Shifu aka Master Shifu, a secure online application that serves as open online e
 
 ****Languages Used:**** HTML, CSS
 
-****Tools Used: ****WebStorm & GitHub
+****Tools Used:****WebStorm & GitHub
 
 ****Application:****
 
@@ -59,7 +59,7 @@ Below are the connection and the DB details,
 
 **Front End Overview –** Application contains below screens for the ease of use and designed intuitively based on cognitive needs.
 
-****Landing Page:** **Slider screens with colorful UI to easily connect with user and convey the mission of this platform.
+****Landing Page:****Slider screens with colorful UI to easily connect with user and convey the mission of this platform.
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/Web_Project1/MEAN_Stack_Project/projectvektor-master/public/Screenprints/Landing%20Page.png)
 
@@ -81,14 +81,14 @@ Below are the connection and the DB details,
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/Web_Project1/MEAN_Stack_Project/projectvektor-master/public/Screenprints/approutingmodulets.png)
 
 
-****Courses Creation Page:** ** Faculty users can log on to the platform and design courses based on their expertise.  Role based access for students and faculty is planned for future development.
+****Courses Creation Page:**** Faculty users can log on to the platform and design courses based on their expertise.  Role based access for students and faculty is planned for future development.
 
 Core creation involves a CRUD operation that invokes node service to store the course information in data store vis JSON. 
 Also integrated with Google Maps and Places API to enable location suggestions in the location field to capture accurate location information. Once the location is entered, the user can view the map of the location below (Where the Google MAP API is called) 
 
 **Google Maps API:**
 
-![image[(https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/Web_Project1/MEAN_Stack_Project/projectvektor-master/public/Screenprints/GoogleMaps_API.png)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/Web_Project1/MEAN_Stack_Project/projectvektor-master/public/Screenprints/GoogleMaps_API.png)
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/Web_Project1/MEAN_Stack_Project/projectvektor-master/public/Screenprints/coursecreation%26edition.png)
 
