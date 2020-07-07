@@ -18,7 +18,7 @@ Shifu aka Master Shifu, a secure online application that serves as open online e
 
 ****Languages Used:**** HTML, CSS
 
-****Tools Used:****WebStorm & GitHub
+****Tools Used:**** WebStorm & GitHub
 
 ****Application:****
 
@@ -59,7 +59,7 @@ Below are the connection and the DB details,
 
 **Front End Overview –** Application contains below screens for the ease of use and designed intuitively based on cognitive needs.
 
-****Landing Page:****Slider screens with colorful UI to easily connect with user and convey the mission of this platform.
+****Landing Page:**** Slider screens with colorful UI to easily connect with user and convey the mission of this platform.
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/Web_Project1/MEAN_Stack_Project/projectvektor-master/public/Screenprints/Landing%20Page.png)
 
@@ -141,7 +141,9 @@ Cloud based microservices architecture will make it scalable for an enterprise l
 
 ****GitHub Link:**** https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/tree/master/Web/Web_Project1/MEAN_Stack_Project
 
-****Video Link:****
+****Video Link:**** https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=45d470b9-08f5-404d-8db5-abed003b04de
+
+
 
 
 
