@@ -1,4 +1,4 @@
-****Name:Yamini Reddy Dontireddy ****
+****Name:Yamini Reddy Dontireddy****
 
 ****Class ID: 12****
 
@@ -72,7 +72,9 @@ Installed the Simulator and have run the program.Below is the Virtual machine i 
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP1-Mobile/ICP/Screenprints/Simulator.png)
 
-**Source code Link:** https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/tree/master/Mobile/ICP1-Mobile
+****Source code Link:****
+
+https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/tree/master/Mobile/ICP1-Mobile
 
 
 
