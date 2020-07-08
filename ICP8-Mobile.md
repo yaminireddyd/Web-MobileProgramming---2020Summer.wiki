@@ -66,7 +66,7 @@ Place where you can play with the components.You can change the alignments, colo
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP1-Mobile/ICP/Screenprints/Layout_mainactivityxml.png)
 
-****Running App:** **
+****Deploying App:****
 
 Installed the Simulator and have run the program.Below is the Virtual machine i have created to run the app. 
 
