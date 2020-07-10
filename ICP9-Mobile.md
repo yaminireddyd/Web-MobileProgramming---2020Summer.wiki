@@ -54,7 +54,7 @@ The user can navigate back to the order screen by clicking on the button "Go bac
 
 The email is sent and below is the outllook screen print of the email delivery. 
 
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP2-Mobile/PizzaOrderApp/ScreenPrints/Aftersending%20mail.jpeg)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP2-Mobile/PizzaOrderApp/ScreenPrints/output.jpeg)
 
 ****Code Snippets:****
 
