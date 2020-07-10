@@ -50,6 +50,12 @@ The user can navigate back to the order screen by clicking on the button "Go bac
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP2-Mobile/PizzaOrderApp/ScreenPrints/GmailSummary.png)
 
+****Outlook Snippet****
+
+The email is sent and below is the outllook screen print of the email delivery. 
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP2-Mobile/PizzaOrderApp/ScreenPrints/Aftersending%20mail.jpeg)
+
 ****Code Snippets:****
 
 This is the key building block of the Android apps and can define all the permissions.I have added the internet permission in AndroidManifest.xml file to enable internet access in device/emulator .
