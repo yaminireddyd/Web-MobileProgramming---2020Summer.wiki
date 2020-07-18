@@ -48,6 +48,10 @@ The user can start, play and stop the recordings.
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/Recording.png)
 
+After clicking on the "Play Recording", the user can hear the recording and can view the message as below.
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/PlayRecording.png)
+
 ****Storage:****
 
 The user can enter any text and can click on "save". After clicking on "load" the user can view the saved data as below.
