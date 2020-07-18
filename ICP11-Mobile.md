@@ -1,85 +1,130 @@
-Name:Yamini Reddy Dontireddy
+****Name:Yamini Reddy Dontireddy****
 
-Class ID: 12
+****Class ID: 12****
 
-Moto:
+****Moto:****
 
-Android Hardware Components APP -The user should be able to view the list of earthquake places and should be able to navigate to the USGS link - android application.
+Android Hardware Components APP - The user should be able to explore various Hardware Components of Android Studio such as Audio,camera, Location & Storage - Android Application.
 
-Tools & Technologies used:
+****Tools & Technologies used:****
 
 Android Studio, Java, GitHub
 
-App Icon:
+****App Icon:****
 
-The app name is "EarthQuakeApp". If searched in the phone, you will be able to find the icon as below.
+The app name is "AndroidHardware". If searched in the phone, you will be able to find the icon as below.
 
-image
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/AppSearch.png)
 
-EarthQuake ListItems Screen:
+****Home Screen:****
 
-Below is the Screen where the user can view the different places where the Earthquakes occured.
+Below is the Screen where the user can view the different options.
 
-image
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/HomePage.png)
 
-After clicking on any of the listed view, you will be able to navigate to the USGS link as below. a
+After clicking on any of the button, you will be able to navigate to the respective page.
 
-image
+****Location:**** 
 
-Code Snippets:
+When the user clicks on "My place - Location " button , you will navigate to the below page. 
 
-API - JSON Data: Below is the JSON data where the respective paramenters/queries such as limit , minmag, maxmag etc.. used.
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/Location.png)
 
-The USGS link with all the parameter details are gathered from the below site.
+****Camera:****
 
-image
+When the user clicks on "Camera - Let's take the snap " button , you will navigate to the below page.
 
-image
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/Camera1.png)
 
-Android Mainfest XML file:
+After capturing the image and clicking on save, the image gets saved in the page as below.
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/Camera3.png)
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/Camera4.png)
+
+****Recording:****
+
+The user can start, play and stop the recordings.
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/Recording.png)
+
+****Storage:****
+
+The user can enter any text and can click on "save". After clicking on "load" the user can view the saved data as below.
+
+Entered "yamini.txt" and clicked on save. 
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/SaveFile1.png)
+
+After clicking on the Load , you will view the same file. 
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/SaveFile3.png)
+
+****Code Snippets:****
+
+****Android Mainfest XML file:****
 
 This is the key building block of the Android apps and can define all the permissions.I have added the internet permission in AndroidManifest.xml file to enable internet access in device/emulator .
 
-AndroidMainfest.XML Snippet:
+****AndroidMainfest.XML Snippet:****
 
-image
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/AndroidMainfestXML.png)
 
-Java Code Snippets:
+****Java Code Snippets:****
 
 The activity navigation functionalities have been defined in the Java code below.
 
+****Main Activity:****
 
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/MAinActivity_Java.png)
 
-image
+****Location Activity:****
 
-A URL is created, and a connection is established.Various data for the fields such as url, place, features etc are feteched from the JSON data.
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/LocationActivity_Java.png)
 
-image
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/LocationActivity2_Java.png)
 
-image
+****Camera Activity:****
 
-Using Adapters, the data items is converted into the view items.
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/CameraActivity_Java.png)
 
-image
+****Storage Activity:****
 
-image
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/StorageActivity_Java.png)
 
-And finally the Asynctask to retrieve the earthquake data
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/StorageActivity1_Java.png)
 
-Layout Snippets:
+****Layout Snippets:****
 
 Place where you can play with the components.You can change the alignments, color insert all the properties and can switch between the design and text tabs .
 
-ActivityXML Snippet - E
+****MainActivityXML Snippet****
 
-image
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/MainActivity.png)
 
-image
+****LocationActivityXML Snippet****
 
-Deploying App:
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/LocationActivity.png)
+
+****CameraActivityXML Snippet****
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/CameraActivity.png)
+
+****RecordingActivityXML Snippet****
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/RecordActivity.png)
+
+****StorageActivityXML Snippet****
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/StorageActivity.png)
+
+****Deploying App:****
 
 Installed the Simulator and have run the program.Below is the Virtual machine i have created to run the app.
 
-image
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP4-Mobile/AndroidHardware/ScreenPrints/emulator.png)
 
-Source code Link:
+****Source code Link:****
+
+https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/tree/master/Mobile/ICP4-Mobile/AndroidHardware
+
