@@ -19,13 +19,17 @@ The app name is "SpeechtoText". If searched in the phone, you will be able to fi
 
 Below is the Screen where the system says "Hello".
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/Output1.png)
 
 After clicking on the mic , the user can talk and and the text gets displayed in the editor.
 
 i.e Once the user said hello, the app should speak, "what is your name? and then the user clicks on the mic button to say, "My name is" +<your name> and extracts the name of the user and then save it as editor level.
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/Output2.png)
+
+Displays the time too as below.
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/Output3.png)
 
 ****Code Snippets:****
 
@@ -33,7 +37,7 @@ i.e Once the user said hello, the app should speak, "what is your name? and then
 
 Installed the Vysor extension and used the Android phone.
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/VysorExtension.png)
 
 **Android Mainfest XML file:**
 
@@ -41,17 +45,24 @@ This is the key building block of the Android apps and can define all the permis
 
 ****AndroidMainfest.XML Snippet:****
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/AndroidManifestXM.png)
 
 ****Java Code Snippets:****
 
 Using Intents and various methods , the speech is taken and the text is displayed in the editor.
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/MainActivity_Java2.png)
 
-![image](
+Below are the important steps for this:
 
-![image](
+1.Firstly, recognised the intent by  "Intent intent= new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)"
+2.Then specified package to identify your application.
+3.Displayed a hint to the user in the dialog box.
+4.Then given a hint to the recogniser about what the user is going to say and finally you can launch the activity for a result.
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/MainActivity_Java1.png)
+
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/MainActivity.png)
 
 ****Layout Snippets:****
 
@@ -59,7 +70,11 @@ Place where you can play with the components.You can change the alignments, colo
 
 ****ActivityXML Snippet - MainActivity**** 
 
-![image](
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/Layout-MainactivityXML.png)
 
 ****Source code Link:****
+
+https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/tree/master/Mobile/ICP6-Mobile/SpeechToText
+
+
 
