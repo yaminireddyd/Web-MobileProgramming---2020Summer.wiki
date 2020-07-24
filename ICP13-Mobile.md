@@ -33,7 +33,7 @@ Displays the time too as below.
 
 ****Code Snippets:****
 
-****Vysor: google Chrome Extension ****
+****Vysor: google Chrome Extension****
 
 Installed the Vysor extension and used the Android phone.
 
