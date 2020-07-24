@@ -56,8 +56,11 @@ Using Intents and various methods , the speech is taken and the text is displaye
 Below are the important steps for this:
 
 1.Firstly, recognised the intent by  "Intent intent= new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)"
+
 2.Then specified package to identify your application.
+
 3.Displayed a hint to the user in the dialog box.
+
 4.Then given a hint to the recogniser about what the user is going to say and finally you can launch the activity for a result.
 
 ![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Mobile/ICP6-Mobile/SpeechToText/Documentation/Screen-Prints/MainActivity_Java1.png)
