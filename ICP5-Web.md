@@ -63,16 +63,13 @@ Developed a CountDown Timer using Angular.
 
 Below is the look of the UI when the user lands on the page.
 
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-5(Web%20Lesson5)/Task2-CountDown/Screenprints/Output1.png)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-5(Web%20Lesson5)/Task2-CountDown/Screenprints/updated.png)
 
 The user can select the event from the drop down and also enter the time.And can click on play button to start the timer. 
 
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-5(Web%20Lesson5)/Task2-CountDown/Screenprints/Output2.png)
+![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-5(Web%20Lesson5)/Task2-CountDown/Screenprints/Updated1.png)
 
-when the user clicks on the stop button , the timer stops as below
-
-![image](https://github.com/yaminireddyd/Web-MobileProgramming---2020Summer/blob/master/Web/ICP-5(Web%20Lesson5)/Task2-CountDown/Screenprints/Output3.png)
-
+when the user clicks on the stop button , the timer stops.
 
 **Components - HTML, CSS and TypeScript Snippets**
 
